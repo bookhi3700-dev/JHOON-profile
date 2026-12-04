@@ -96,6 +96,14 @@ footer{max-width:1080px;margin:0 auto;padding:32px 24px 48px;border-top:1px soli
 .trail li:hover span,.trail li:focus-visible span,.trail li.on span{opacity:1;visibility:visible;transform:translate(-50%,0)}
 .trail li:focus-visible img{box-shadow:0 0 0 2px var(--gold)}
 .trail li.on img{transform:translateY(-2px) scale(1.25)}
+.cards.duo{grid-template-columns:repeat(2,1fr)}
+@media(max-width:760px){.cards.duo{grid-template-columns:1fr}}
+.card.gig{display:flex;flex-direction:column;text-decoration:none;transition:border-color .2s ease,transform .2s ease}
+.card.gig:hover{border-color:rgba(201,164,92,.6);transform:translateY(-2px)}
+.card.gig .cat{color:var(--gold);font-size:12px;letter-spacing:.1em;margin:0 0 12px}
+.card.gig p.d{flex:1}
+.card.gig .go{margin-top:20px;color:var(--ink);font-size:13.5px}
+.card.gig:hover .go{color:var(--gold)}
 footer{border-top:0!important;padding-top:16px!important}
 </style>
 </head>
@@ -106,6 +114,7 @@ footer{border-top:0!important;padding-top:16px!important}
     <a href="#about"><span data-l="ko">소개</span><span data-l="en">About</span></a>
     <a href="#work"><span data-l="ko">하는 일</span><span data-l="en">Work</span></a>
     <a href="#experience"><span data-l="ko">이력</span><span data-l="en">Experience</span></a>
+    <a href="#works"><span data-l="ko">작품</span><span data-l="en">Works</span></a>
     <a href="#links"><span data-l="ko">채널</span><span data-l="en">Links</span></a>
   </nav>
   <div class="lang"><button class="on" data-k="ko">KOR</button> <button data-k="en">ENG</button></div>
@@ -202,8 +211,21 @@ footer{border-top:0!important;padding-top:16px!important}
   </div>
 </section>
 
+<section class="sec" id="works">
+  <p class="no">04 / <span data-l="ko">작품</span><span data-l="en">WORKS</span></p>
+  <h2><span data-l="ko">경험을<br>작품으로.</span><span data-l="en">Experience,<br>made into work.</span></h2>
+  <p class="lead"><span data-l="ko">현장에서 쌓은 노하우를 담아 직접 만들었습니다.</span><span data-l="en">Built from what I have learned in the field.</span></p>
+  <div class="cards duo">
+    <a class="card gig" href="https://kmong.com/gig/878486" target="_blank" rel="noopener"><p class="cat"><span data-l="ko">자료·템플릿 · 구글시트</span><span data-l="en">TEMPLATE · GOOGLE SHEETS</span></p><h3><span data-l="ko">PT 수업 플래너</span><span data-l="en">PT Class Planner</span></h3><p class="d" data-l="ko">PT 수업 시간표를 자동으로 짜 주는 구글시트 플래너.</p><p class="d" data-l="en">A Google Sheets planner that builds PT class schedules automatically.</p><span class="go"><span data-l="ko">크몽에서 보기 →</span><span data-l="en">View on Kmong →</span></span></a>
+    <a class="card gig" href="https://kmong.com/gig/878629" target="_blank" rel="noopener"><p class="cat"><span data-l="ko">전자책 · 직무역량</span><span data-l="en">E-BOOK · CAREER SKILLS</span></p><h3><span data-l="ko">품질의 정석</span><span data-l="en">The Quality Playbook</span></h3><p class="d" data-l="ko">품질 15년 차의 현장 실무를 담은 전자책.</p><p class="d" data-l="en">An e-book of hands-on practice from 15 years in automotive quality.</p><span class="go"><span data-l="ko">크몽에서 보기 →</span><span data-l="en">View on Kmong →</span></span></a>
+  </div>
+  <div class="sub2">
+    <a class="lnk" href="https://kmong.com/@스카보로" target="_blank" rel="noopener"><b><span data-l="ko">크몽 · 전체 작품 보기</span><span data-l="en">Kmong · All works</span></b><span>kmong.com/@스카보로</span></a>
+  </div>
+</section>
+
 <section class="sec" id="links">
-  <p class="no">04 / <span data-l="ko">채널</span><span data-l="en">LINKS</span></p>
+  <p class="no">05 / <span data-l="ko">채널</span><span data-l="en">LINKS</span></p>
   <h2><span data-l="ko">여기서<br>만나요.</span><span data-l="en">Find me<br>here.</span></h2>
   <a class="lnk hl" href="mailto:jhoon8708@naver.com"><b><span data-l="ko">이메일</span><span data-l="en">e-mail</span></b><span>jhoon8708@naver.com</span></a>
   <a class="lnk" href="https://calcbaksa.com" target="_blank" rel="noopener"><b><span data-l="ko">계산박사 · 생활 계산기 모음</span><span data-l="en">Calc Doctor · 계산박사</span></b><span>calcbaksa.com</span></a>
